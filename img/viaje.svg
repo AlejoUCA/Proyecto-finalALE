@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Paisaje de viaje</title>
+  <desc id="desc">Ilustración de un sol, montañas, lago y una ruta serpenteante.</desc>
+  <rect width="720" height="480" rx="28" fill="#e7efe7"/>
+  <circle cx="536" cy="113" r="52" fill="#e7a75e"/>
+  <path d="M0 302 151 121l152 181Z" fill="#789681"/>
+  <path d="m177 302 184-224 190 224Z" fill="#547866"/>
+  <path d="m301 176 60-98 77 91-50-19-26 26-28-20Z" fill="#f7f8f3"/>
+  <path d="m495 302 95-128 130 128v178H495Z" fill="#8da89a"/>
+  <path d="M0 302c99-37 204-39 313 0s210 38 407-4v182H0Z" fill="#b9d1c6"/>
+  <path d="M0 358c138-26 235-17 338 5s225 15 382-19v136H0Z" fill="#d9e7dc"/>
+  <path d="M161 480c29-47 56-78 102-94 36-12 71-5 94 16 24 22 17 51-5 78" fill="none" stroke="#e7a75e" stroke-linecap="round" stroke-width="12" stroke-dasharray="2 20"/>
+  <circle cx="162" cy="480" r="14" fill="#2f6d57"/>
+  <circle cx="352" cy="399" r="12" fill="#2f6d57"/>
+</svg>

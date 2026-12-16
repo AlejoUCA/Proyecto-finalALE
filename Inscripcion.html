@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulario de inscripción a experiencias de viaje de ALMMA.">
+  <title>Inscripción | Rumbo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Rumbo<span>.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="Estadisticas.html">Estadísticas</a>
+      <a href="Datos.html">Sobre los datos</a>
+      <a href="Destinos.html">Destinos</a>
+      <a href="Inscripcion.html" aria-current="page">Inscripción</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading">
+      <p class="eyebrow">ALMMA · EXPERIENCIAS DE VIAJE</p>
+      <h1>Formulario de inscripción</h1>
+      <p>Cuéntanos un poco sobre ti y el destino que te gustaría conocer.</p>
+    </section>
+
+    <section class="registration-card" aria-label="Datos de inscripción">
+      <img class="registration-logo" src="img/logo%20Almma.jpg" alt="Logotipo de ALMMA">
+      <form id="registration-form">
+        <div class="form-field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="edad">Edad</label>
+          <input id="edad" name="edad" type="number" min="1" max="120" inputmode="numeric" required>
+        </div>
+
+        <div class="form-field">
+          <label for="destino">Destino preferido</label>
+          <select id="destino" name="destino" required>
+            <option value="" selected disabled>Selecciona un destino</option>
+            <optgroup label="Caminatas">
+              <option value="Sueva">Sueva</option>
+              <option value="Embalse El Hato">Embalse El Hato</option>
+            </optgroup>
+            <optgroup label="Escapadas">
+              <option value="Las Gachas">Las Gachas</option>
+              <option value="Guejar">Güéjar</option>
+            </optgroup>
+            <optgroup label="Viajes Nacionales">
+              <option value="La Guajira">La Guajira</option>
+            </optgroup>
+            <optgroup label="Viajes Internacionales">
+              <option value="Cuba">Cuba</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="comentarios">Comentarios</label>
+          <textarea id="comentarios" name="comentarios" rows="5" placeholder="Escribe aquí tus comentarios (opcional)"></textarea>
+        </div>
+
+        <p class="form-note">Este sitio está alojado como página estática; todavía no está conectado a un servicio para recibir inscripciones.</p>
+        <button class="button" type="submit">Enviar inscripción</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">Rumbo<span>.</span></a>
+    <p>Proyecto informativo de viajes · ALMMA</p>
+  </footer>
+
+  <script src="js/inscripcion.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gráfica interactiva de preferencias de viaje por grupo de edad.">
+  <title>Estadísticas | Rumbo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Rumbo<span>.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="Estadisticas.html" aria-current="page">Estadísticas</a>
+      <a href="Datos.html">Sobre los datos</a>
+      <a href="Destinos.html">Destinos</a>
+      <a href="Inscripcion.html">Inscripción</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading">
+      <p class="eyebrow">EXPLORA LA GRÁFICA</p>
+      <h1>Ideas de viaje, por edades</h1>
+      <p>Compara la valoración de distintas experiencias de viaje. La escala de la hoja va de 0 a 10.</p>
+    </section>
+
+    <section class="chart-card" aria-labelledby="chart-title">
+      <div class="chart-heading">
+        <div>
+          <p class="eyebrow">PREFERENCIAS DE VIAJE</p>
+          <h2 id="chart-title">Valoración por rango de edad</h2>
+        </div>
+        <button class="button button-secondary" id="refresh-chart" type="button">Actualizar datos</button>
+      </div>
+      <p id="chart-status" class="status" role="status" aria-live="polite">Cargando datos de Google Sheets…</p>
+      <div class="chart-wrap">
+        <canvas id="travel-chart" aria-label="Gráfica de preferencias de viaje por rango de edad" role="img"></canvas>
+      </div>
+      <p class="chart-note">Los datos se obtienen de una hoja de Google Sheets publicada. Puede haber un breve retraso hasta que Google refleje cambios recientes.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">Rumbo<span>.</span></a>
+    <p>Proyecto informativo de viajes · <a href="Datos.html">Fuente y metodología</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/graficas.js"></script>
+</body>
+</html>
