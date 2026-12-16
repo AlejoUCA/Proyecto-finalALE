@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explora ideas de viaje y descubre qué experiencias prefieren los viajeros según su edad.">
-  <title>Rumbo | Ideas para tu próximo viaje</title>
+  <meta name="description" content="Descubre experiencias de viaje de Almma_Viajera: caminatas, escapadas, destinos nacionales e internacionales.">
+  <title>Almma_Viajera | Viajes que inspiran</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html">Rumbo<span>.</span></a>
+    <a class="brand" href="index.html">Almma_Viajera</a>
     <nav aria-label="Navegación principal">
       <a href="index.html" aria-current="page">Inicio</a>
       <a href="Estadisticas.html">Estadísticas</a>
       <a href="Datos.html">Sobre los datos</a>
       <a href="Destinos.html">Destinos</a>
+      <a href="Experiencias.html">Experiencias</a>
       <a href="Inscripcion.html">Inscripción</a>
     </nav>
   </header>
@@ -22,41 +23,74 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">INSPIRACIÓN PARA VIAJAR</p>
-        <h1>El viaje ideal empieza por conocerte.</h1>
-        <p>Explora destinos que inspiran y compara las preferencias de distintos grupos de edad.</p>
-        <a class="button" href="Destinos.html">Ver destinos <span aria-hidden="true">→</span></a>
-        <a class="text-link" href="Inscripcion.html">Inscribirme a un viaje</a>
+        <img class="home-logo" src="img/logo%20Almma.jpg" alt="Logotipo de ALMMA">
+        <p class="eyebrow">EXPERIENCIAS PARA RECORDAR</p>
+        <h1>Tu próxima aventura empieza aquí.</h1>
+        <p>Explora paisajes naturales, escapadas y destinos dentro y fuera de Colombia. Encuentra el viaje que va contigo.</p>
+        <div class="hero-actions">
+          <a class="button button-orange" href="Destinos.html">Explorar destinos <span aria-hidden="true">→</span></a>
+          <a class="button button-blue" href="Inscripcion.html">Inscribirme</a>
+        </div>
       </div>
-      <img class="hero-image" src="img/viaje.svg" alt="Ilustración de montañas, sol y una ruta de viaje">
+      <img class="hero-image" src="img/camhato.jpg" alt="Paisaje del Embalse El Hato entre montañas">
     </section>
 
     <section class="intro">
-      <p class="eyebrow">UNA GUÍA BASADA EN DATOS</p>
-      <h2>¿Qué te apetece descubrir?</h2>
+      <p class="eyebrow">ELIGE TU EXPERIENCIA</p>
+      <h2>Hay un viaje para cada plan</h2>
       <div class="card-grid">
-        <article class="card">
-          <span class="card-number">01</span>
-          <h3>Caminar al aire libre</h3>
-          <p>Descubre paisajes y lugares para disfrutar de caminatas al aire libre.</p>
+        <article class="card category-card">
+          <img src="img/sueva.jpg" alt="Cascada entre rocas y vegetación en Sueva" loading="lazy" decoding="async">
+          <div class="category-card-content">
+            <span class="card-number">01 · NATURALEZA</span>
+            <h3>Caminatas</h3>
+            <p>Rutas y paisajes para disfrutar al aire libre.</p>
+            <a class="button button-orange" href="Destinos.html#caminatas">Ver destinos <span aria-hidden="true">→</span></a>
+          </div>
         </article>
-        <article class="card">
-          <span class="card-number">02</span>
-          <h3>Escaparte un fin de semana</h3>
-          <p>Encuentra inspiración para una escapada corta o un viaje nacional.</p>
+        <article class="card category-card">
+          <img src="img/LAsgachas2.JPG" alt="Piscinas naturales de Las Gachas" loading="lazy" decoding="async">
+          <div class="category-card-content">
+            <span class="card-number">02 · DESCANSO</span>
+            <h3>Escapadas</h3>
+            <p>Una pausa para descubrir lugares nuevos.</p>
+            <a class="button button-orange" href="Destinos.html#escapadas">Ver destinos <span aria-hidden="true">→</span></a>
+          </div>
         </article>
-        <article class="card">
-          <span class="card-number">03</span>
-          <h3>Viajar más lejos</h3>
-          <p>Compara en las <a href="Estadisticas.html">estadísticas</a> el interés por viajar dentro y fuera del país.</p>
+        <article class="card category-card">
+          <img src="img/guajira2.jpg" alt="Viajero en Punta Gallinas, La Guajira" loading="lazy" decoding="async">
+          <div class="category-card-content">
+            <span class="card-number">03 · COLOMBIA</span>
+            <h3>Viajes nacionales</h3>
+            <p>Explora los paisajes y destinos de Colombia.</p>
+            <a class="button button-orange" href="Destinos.html#nacionales">Ver destinos <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card category-card">
+          <img src="img/cuba1.jpg" alt="Playa cubana y parapente en el cielo" loading="lazy" decoding="async">
+          <div class="category-card-content">
+            <span class="card-number">04 · AVENTURA</span>
+            <h3>Viajes internacionales</h3>
+            <p>Conoce otros lugares y culturas.</p>
+            <a class="button button-orange" href="Destinos.html#internacionales">Ver destinos <span aria-hidden="true">→</span></a>
+          </div>
         </article>
       </div>
+    </section>
+
+    <section class="home-stats">
+      <div>
+        <p class="eyebrow">UNA GUÍA BASADA EN DATOS</p>
+        <h2>¿Qué experiencias prefieren los viajeros?</h2>
+        <p>Consulta las valoraciones por rango de edad. La gráfica se actualiza con los datos publicados en Google Sheets.</p>
+      </div>
+      <a class="button button-light" href="Estadisticas.html">Ver estadísticas <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="index.html">Rumbo<span>.</span></a>
-    <p>Proyecto informativo de viajes · Los datos se actualizan desde Google Sheets.</p>
+    <a class="brand" href="index.html">Almma_Viajera</a>
+    <p>Almma_Viajera · Experiencias de viaje para recordar.</p>
   </footer>
 </body>
 </html>
